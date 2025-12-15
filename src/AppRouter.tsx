@@ -4,6 +4,7 @@ import SearchRides from './apps/main-app/pages/Rides/search';
 import MainApp from './apps/main-app/App';
 import DriversApp from './apps/drivers-app/App';
 import AdminApp from './apps/admin-app/App';
+import HotelsApp from './apps/hotels-app/App';
 
 import LoginPage from './pages/login';
 import SignupPage from './pages/signup';
@@ -25,15 +26,19 @@ function AppRouter() {
       <Route path="/drivers/*" component={DriversApp} />
       <Route path="/drivers" component={DriversApp} />
 
-      {/* 4. Admin App */}
+      {/* 4. Hotels App */}
+      <Route path="/hotels/*" component={HotelsApp} />
+      <Route path="/hotels" component={HotelsApp} />
+
+      {/* 5. Admin App */}
       <Route path="/admin/*" component={AdminApp} />
       <Route path="/admin" component={AdminApp} />
 
-      {/* 5. Aplicação principal */}
+      {/* 6. Aplicação principal */}
       <Route path="/:rest*" component={MainApp} />
       <Route path="/" component={MainApp} />
 
-      {/* 6. 404 */}
+      {/* 7. 404 */}
       <Route component={NotFoundPage} />
     </Switch>
   );
